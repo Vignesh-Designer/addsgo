@@ -1,0 +1,91 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 64px;
+  background: rgba(8, 15, 28, 0.94);
+}
+
+.viewerImage {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100dvh - 128px);
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.control {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.control:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.control:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+.closeButton {
+  top: 20px;
+  right: 20px;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.previousButton {
+  left: 20px;
+}
+
+.nextButton {
+  right: 20px;
+}
+
+.counter {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  padding: 6px 12px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 600px) {
+  .overlay {
+    padding: 64px 14px;
+  }
+
+  .closeButton {
+    top: 12px;
+    right: 12px;
+  }
+
+  .previousButton {
+    left: 10px;
+  }
+
+  .nextButton {
+    right: 10px;
+  }
+}

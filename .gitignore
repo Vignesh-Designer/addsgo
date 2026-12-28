@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment & secrets (keep example templates)
+.env
+.env.*
+!.env.example
+!.env.local.example
+backend/.env
+!backend/.env.example
+frontend/.env.*
+!frontend/.env.local.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+*.sql
+
+# User uploads & runtime media
+backend/uploads/
+backend/private_uploads/
+
+# Builds & caches
+frontend/.next/
+frontend/out/
+frontend/build/
+.next/
+dist/
+build/
+
+# Server runtime / deploy artifacts
+.deploy-backups/
+.config/
+.local/
+.npm/
+.pm2/
+
+# Logs & archives
+*.log
+*.zip
+*.tar.gz
+.DS_Store

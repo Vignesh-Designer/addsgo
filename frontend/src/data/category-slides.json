@@ -1,0 +1,168 @@
+{
+  "property-for-rent": [
+    {
+      "name": "Apartment",
+      "slug": "rent-apartments",
+      "image": "/images/categories/apartment.jpg"
+    },
+    {
+      "name": "House",
+      "slug": "rent-houses",
+      "image": "/images/categories/house.jpg"
+    },
+    {
+      "name": "Hotel Apartment",
+      "slug": "property-for-rent-hotel-apartment",
+      "image": "/images/categories/bedroom.jpg"
+    },
+    {
+      "name": "Commercial",
+      "slug": "property-for-rent-commercial",
+      "image": "/images/categories/building.jpg"
+    }
+  ],
+  "property-for-sale": [
+    {
+      "name": "Apartment",
+      "slug": "sale-apartments",
+      "image": "/images/categories/apartment.jpg"
+    },
+    {
+      "name": "House",
+      "slug": "sale-houses",
+      "image": "/images/categories/house.jpg"
+    },
+    {
+      "name": "Hotel Apartment",
+      "slug": "property-for-sale-hotel-apartment",
+      "image": "/images/categories/bedroom.jpg"
+    },
+    {
+      "name": "Commercial",
+      "slug": "sale-commercial",
+      "image": "/images/categories/building.jpg"
+    }
+  ],
+  "rooms-for-rent": [
+    {
+      "name": "Apartment",
+      "slug": "rooms-for-rent-apartment",
+      "image": "/images/categories/apartment.jpg"
+    },
+    {
+      "name": "Private Room",
+      "slug": "private-room",
+      "image": "/images/categories/bedroom.jpg"
+    },
+    {
+      "name": "Kitchen",
+      "slug": "rooms-for-rent-kitchen",
+      "image": "/images/categories/kitchen.jpg"
+    },
+    {
+      "name": "House",
+      "slug": "rooms-for-rent-house",
+      "image": "/images/categories/house.jpg"
+    }
+  ],
+  "motors": [
+    {
+      "name": "Used Cars",
+      "slug": "cars",
+      "image": "/images/categories/car.jpg"
+    },
+    {
+      "name": "Motorcycles",
+      "slug": "motorcycles",
+      "image": "/images/categories/motorcycle.jpg"
+    },
+    {
+      "name": "Boats",
+      "slug": "motors-boats",
+      "image": "/images/categories/boat.jpg"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Engineering",
+      "slug": "jobs-engineering",
+      "image": "/images/categories/engineer.jpg"
+    },
+    {
+      "name": "Medical / Healthcare",
+      "slug": "jobs-medical-healthcare",
+      "image": "/images/categories/medical.jpg"
+    },
+    {
+      "name": "Cook / Chef",
+      "slug": "jobs-cook-chef",
+      "image": "/images/categories/chef.jpg"
+    },
+    {
+      "name": "Information Technology (IT)",
+      "slug": "jobs-it",
+      "image": "/images/categories/computer.jpg"
+    }
+  ],
+  "classifieds": [
+    {
+      "name": "Used Cars",
+      "slug": "cars",
+      "image": "/images/categories/car.jpg"
+    },
+    {
+      "name": "Mobile Phones & Tablets",
+      "slug": "classifieds-phones",
+      "image": "/images/categories/phone.jpg"
+    },
+    {
+      "name": "Computer & Networking",
+      "slug": "classifieds-computers",
+      "image": "/images/categories/computer.jpg"
+    },
+    {
+      "name": "Furniture, Home & Gardens",
+      "slug": "classifieds-furniture",
+      "image": "/images/categories/furniture.jpg"
+    },
+    {
+      "name": "Camera & Imaging",
+      "slug": "classifieds-camera-imaging",
+      "image": "/images/categories/camera.jpg"
+    }
+  ],
+  "community": [
+    {
+      "name": "Domestic Services",
+      "slug": "community-domestic-services",
+      "image": "/images/categories/repair.jpg"
+    },
+    {
+      "name": "Tutors & Classes",
+      "slug": "community-tutors-classes",
+      "image": "/images/categories/tutor.jpg"
+    },
+    {
+      "name": "Health & Wellbeing Services",
+      "slug": "community-health-wellbeing-services",
+      "image": "/images/categories/fitness.jpg"
+    },
+    {
+      "name": "Web & Computer Services",
+      "slug": "community-web-computer-services",
+      "image": "/images/categories/web.jpg"
+    }
+  ],
+  "agriculture-items": [
+    {
+      "name": "Tractor",
+      "slug": "agriculture-items-tractor",
+      "image": "/images/categories/tractor.jpg"
+    },
+    {
+      "name": "Combine Harvester",
+      "slug": "agriculture-items-combine-harvester",
+      "image": "/images/categories/combine-harvester.jpg"
+    }
+  ]
+}

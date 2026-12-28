@@ -1,0 +1,143 @@
+.page {
+  flex: 1;
+  padding: 40px 0 64px;
+  background: var(--bg-main);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.heading h1 {
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-size: 2rem;
+}
+
+.heading p,
+.state p,
+.unavailable p {
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.browse {
+  color: var(--primary);
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.state {
+  padding: 64px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+
+  background: #ffffff;
+  text-align: center;
+}
+
+.state h2 {
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.state p {
+  max-width: 500px;
+  margin: 0 auto 24px;
+}
+
+.primary {
+  display: inline-block;
+
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 8px;
+
+  background: var(--primary);
+  color: #ffffff;
+
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+
+  cursor: pointer;
+}
+
+.primary:focus-visible,
+.browse:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+.heart {
+  display: block;
+  margin-bottom: 12px;
+  color: #e11d48;
+  font-size: 4rem;
+}
+
+.count {
+  margin-bottom: 18px;
+  color: var(--text-light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.unavailable {
+  margin-top: 36px;
+}
+
+.unavailable > p {
+  margin: 8px 0 20px;
+}
+
+.unavailableCard {
+  position: relative;
+
+  padding: 66px 18px 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+
+  background: #ffffff;
+}
+
+.unavailableCard h3 {
+  color: var(--text-dark);
+  font-size: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding-top: 28px;
+  }
+
+  .heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

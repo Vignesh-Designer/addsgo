@@ -1,0 +1,214 @@
+.carousel {
+  --carousel-accent: #ffc857;
+  position: relative;
+  isolation: isolate;
+  min-height: 460px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 28px;
+  background: #17314d;
+  box-shadow: 0 28px 70px rgba(17, 40, 57, 0.2);
+}
+
+.blue {
+  --carousel-accent: #83c7ff;
+}
+
+.green {
+  --carousel-accent: #9df2c2;
+}
+
+.violet {
+  --carousel-accent: #d7b7ff;
+}
+
+.orange {
+  --carousel-accent: #ffcc8b;
+}
+
+.saffron {
+  --carousel-accent: #ffd36a;
+}
+
+.imageLayer {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  animation: imageReveal 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.imageLayer img {
+  object-fit: cover;
+  animation: imageDrift 8s ease-in-out both;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(8, 21, 38, 0.02) 22%, rgba(8, 21, 38, 0.77) 100%),
+    linear-gradient(90deg, rgba(8, 21, 38, 0.26), transparent 80%);
+}
+
+.content {
+  position: absolute;
+  right: 30px;
+  bottom: 90px;
+  left: 34px;
+  max-width: 440px;
+  color: #fff;
+  animation: copyRise 550ms 100ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.77rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--carousel-accent);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--carousel-accent) 22%, transparent);
+}
+
+.content h2 {
+  max-width: 420px;
+  margin: 13px 0 15px;
+  color: #fff;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 780;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.category {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.13);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+}
+
+.controls {
+  position: absolute;
+  right: 25px;
+  bottom: 22px;
+  left: 25px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.arrow {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  background: rgba(13, 29, 48, 0.28);
+  color: white;
+  font-size: 1.12rem;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.arrow:hover {
+  transform: scale(1.08);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.arrow:focus-visible,
+.dot:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.dots {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.55);
+  cursor: pointer;
+  transition: width 220ms ease, background-color 220ms ease;
+}
+
+.selectedDot {
+  width: 25px;
+  background: var(--carousel-accent);
+}
+
+@keyframes imageReveal {
+  from { opacity: 0; transform: scale(1.035); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes imageDrift {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+
+@keyframes copyRise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 760px) {
+  .carousel {
+    min-height: 380px;
+    border-radius: 22px;
+  }
+
+  .content {
+    right: 22px;
+    bottom: 88px;
+    left: 23px;
+  }
+
+  .controls {
+    right: 18px;
+    bottom: 17px;
+    left: 18px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .imageLayer,
+  .imageLayer img,
+  .content {
+    animation: none;
+  }
+
+  .arrow,
+  .dot {
+    transition: none;
+  }
+}

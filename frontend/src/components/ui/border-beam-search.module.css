@@ -1,0 +1,59 @@
+.borderBeam {
+  --beam-duration: 6s;
+  --beam-width: 30%;
+
+  position: relative;
+  isolation: isolate;
+  padding: 1px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-sizing: border-box;
+}
+
+/* Static logo-inspired gradient ring. */
+.borderBeam::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  padding: 3px;
+  background: linear-gradient(
+    110deg,
+    #f5df21 0%,
+    #ff9b1a 16%,
+    #f34270 32%,
+    #7445f5 49%,
+    #168cff 66%,
+    #00c7d2 82%,
+    #20c85a 100%
+  );
+  filter: grayscale(1);
+  opacity: 0.62;
+  pointer-events: none;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+
+  /* Keep the gradient visible only along the edge */
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+
+.borderBeam:hover::before,
+.borderBeam:focus-within::before {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+.beamContent {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  border-radius: inherit;
+}

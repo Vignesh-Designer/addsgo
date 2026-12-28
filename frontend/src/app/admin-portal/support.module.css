@@ -1,0 +1,100 @@
+.supportInbox {
+  display: grid;
+  grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.8fr);
+  min-height: 620px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+}
+
+.supportSidebar {
+  overflow-y: auto;
+  border-right: 1px solid var(--border-color);
+  background: #ffffff;
+}
+
+.supportConversation {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  background: #f8fafc;
+}
+
+.supportAttachment {
+  display: block;
+  width: 360px;
+  max-width: 100%;
+  max-height: 320px;
+  margin-top: 8px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.unreadAdminThread {
+  position: relative;
+}
+
+.unreadAdminThread:hover {
+  background: #e2efff !important;
+}
+
+.unreadAdminBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  margin-left: 8px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  vertical-align: middle;
+}
+
+@media (max-width: 700px) {
+  .supportInbox {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .supportSidebar {
+    max-height: 220px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border-color);
+    overscroll-behavior: contain;
+  }
+
+  .supportConversation {
+    min-height: 480px;
+  }
+
+  .supportConversation > header {
+    overflow-wrap: anywhere;
+  }
+
+  .supportConversation > div {
+    min-height: 260px !important;
+    padding: 12px !important;
+  }
+
+  .supportConversation > form {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px !important;
+    padding: 10px !important;
+  }
+
+  .supportConversation > form input,
+  .supportConversation > form button {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .supportConversation > form button {
+    white-space: normal;
+  }
+}

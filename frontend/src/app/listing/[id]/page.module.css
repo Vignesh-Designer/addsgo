@@ -1,0 +1,353 @@
+.container {
+  padding: 40px 0 80px 0;
+  background-color: var(--bg-main);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+@media (min-width: 992px) {
+  .layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.jobLayout {
+  grid-template-columns: 1fr;
+}
+
+/* Left Column Styling */
+.mainImageWrapper {
+  background-color: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 450px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.mainImageTrigger {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  background: #f8fafc;
+  border: 0;
+  cursor: zoom-in;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mainImageTrigger:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: -3px;
+}
+
+.infoCard {
+  background-color: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 850;
+  color: var(--primary);
+}
+
+.viewsBadge {
+  background-color: var(--bg-main);
+  color: var(--text-light);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+/* Specs Section */
+.specsTitle {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.specsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 576px) {
+  .specsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.specItem {
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.specLabel {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.specValue {
+  font-size: 0.95rem;
+  font-weight: 750;
+  color: var(--text-dark);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+/* Description Details */
+.descriptionText {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  white-space: pre-line;
+}
+
+/* Right Column Styling */
+.sellerCard {
+  background-color: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  height: fit-content;
+  position: sticky;
+  top: 92px; /* Hang below sticky navbar */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sellerTitle {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+  margin-bottom: 5px;
+}
+
+.sellerProfile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border: 2px solid var(--primary);
+}
+
+.sellerName {
+  font-size: 1.05rem;
+  font-weight: 750;
+  color: var(--text-dark);
+}
+
+.sellerMeta {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.actionBtn {
+  width: 100%;
+  padding: 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s;
+}
+
+.phoneBtn {
+  background-color: var(--success);
+  color: white;
+  text-decoration: none;
+}
+
+.phoneBtn:hover {
+  background-color: #0d9488;
+}
+
+.whatsappBtn {
+  background-color: #25d366;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.whatsappBtn:hover {
+  background-color: #1da851;
+}
+
+.myAdNotice {
+  background-color: var(--primary-light);
+  border: 1px solid rgba(0, 75, 191, 0.15);
+  color: var(--primary);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.manageAdLink {
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.manageAdLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 24px 0 48px;
+  }
+
+  .backLink {
+    margin-bottom: 16px;
+  }
+
+  .layout {
+    gap: 18px;
+  }
+
+  .mainImageWrapper {
+    height: clamp(220px, 62vw, 380px);
+    margin-bottom: 16px;
+  }
+
+  .infoCard {
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+
+  .headerRow {
+    gap: 10px;
+  }
+
+  .price {
+    font-size: clamp(1.45rem, 7vw, 2rem);
+  }
+
+  .title {
+    font-size: clamp(1.25rem, 5.6vw, 1.6rem);
+    overflow-wrap: anywhere;
+  }
+
+  .meta {
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+
+  .specsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .specItem {
+    padding: 10px;
+    overflow-wrap: anywhere;
+  }
+
+  .sellerCard {
+    position: static;
+    padding: 18px;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .infoCard,
+  .sellerCard {
+    padding: 14px;
+  }
+
+  .specsGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

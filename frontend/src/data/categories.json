@@ -1,0 +1,606 @@
+[
+  {
+    "name": "Property for Rent",
+    "subcategories": [
+      {
+        "name": "Residential",
+        "slug": "property-for-rent-residential"
+      },
+      {
+        "name": "Commercial",
+        "slug": "property-for-rent-commercial"
+      },
+      {
+        "name": "Rooms",
+        "slug": "property-for-rent-rooms"
+      },
+      {
+        "name": "Monthly Rent",
+        "slug": "property-for-rent-monthly-rent"
+      },
+      {
+        "name": "Daily Rent",
+        "slug": "property-for-rent-daily-rent"
+      },
+      {
+        "name": "Apartment",
+        "slug": "rent-apartments"
+      },
+      {
+        "name": "House",
+        "slug": "rent-houses"
+      },
+      {
+        "name": "Hotel Apartment",
+        "slug": "property-for-rent-hotel-apartment"
+      },
+      {
+        "name": "Residential Building",
+        "slug": "property-for-rent-residential-building"
+      },
+      {
+        "name": "Bachelor Rooms",
+        "slug": "property-for-rent-bachelor-rooms"
+      }
+    ],
+    "slug": "property-for-rent",
+    "icon": "🏢"
+  },
+  {
+    "name": "Property for Sale",
+    "subcategories": [
+      {
+        "name": "Residential",
+        "slug": "property-for-sale-residential"
+      },
+      {
+        "name": "Commercial",
+        "slug": "sale-commercial"
+      },
+      {
+        "name": "Land",
+        "slug": "property-for-sale-land"
+      },
+      {
+        "name": "Multiple Units",
+        "slug": "property-for-sale-multiple-units"
+      },
+      {
+        "name": "Apartment",
+        "slug": "sale-apartments"
+      },
+      {
+        "name": "House",
+        "slug": "sale-houses"
+      },
+      {
+        "name": "Hotel Apartment",
+        "slug": "property-for-sale-hotel-apartment"
+      },
+      {
+        "name": "Residential Building",
+        "slug": "property-for-sale-residential-building"
+      },
+      {
+        "name": "Bachelor Rooms",
+        "slug": "property-for-sale-bachelor-rooms"
+      }
+    ],
+    "slug": "property-for-sale",
+    "icon": "🏠"
+  },
+  {
+    "name": "Rooms for Rent",
+    "subcategories": [
+      {
+        "name": "Apartment",
+        "slug": "rooms-for-rent-apartment"
+      },
+      {
+        "name": "House",
+        "slug": "rooms-for-rent-house"
+      },
+      {
+        "name": "Hotel Apartment",
+        "slug": "rooms-for-rent-hotel-apartment"
+      },
+      {
+        "name": "Residential Building",
+        "slug": "rooms-for-rent-residential-building"
+      },
+      {
+        "name": "Bachelor Rooms",
+        "slug": "rooms-for-rent-bachelor-rooms"
+      },
+      {
+        "name": "Private Room",
+        "slug": "private-room"
+      },
+      {
+        "name": "Room with Partition",
+        "slug": "rooms-for-rent-room-with-partition"
+      },
+      {
+        "name": "Bed Space",
+        "slug": "rooms-for-rent-bed-space"
+      },
+      {
+        "name": "Attached Bathroom",
+        "slug": "rooms-for-rent-attached-bathroom"
+      },
+      {
+        "name": "Balcony",
+        "slug": "rooms-for-rent-balcony"
+      },
+      {
+        "name": "Kitchen",
+        "slug": "rooms-for-rent-kitchen"
+      }
+    ],
+    "slug": "rooms-for-rent",
+    "icon": "🛏️"
+  },
+  {
+    "name": "Jobs",
+    "subcategories": [
+      {
+        "name": "Accounting / Finance",
+        "slug": "jobs-accounting-finance"
+      },
+      {
+        "name": "Automobile",
+        "slug": "jobs-automobile"
+      },
+      {
+        "name": "Beauty / Salon",
+        "slug": "jobs-beauty-salon"
+      },
+      {
+        "name": "Cleaner / Housekeeper",
+        "slug": "jobs-cleaner-housekeeper"
+      },
+      {
+        "name": "Construction",
+        "slug": "jobs-construction"
+      },
+      {
+        "name": "Cook / Chef",
+        "slug": "jobs-cook-chef"
+      },
+      {
+        "name": "Customer Services / Call Centre",
+        "slug": "jobs-customer-services-call-centre"
+      },
+      {
+        "name": "Data / Management",
+        "slug": "jobs-data-management"
+      },
+      {
+        "name": "Design",
+        "slug": "jobs-design"
+      },
+      {
+        "name": "Driver / Delivery",
+        "slug": "jobs-driver-delivery"
+      },
+      {
+        "name": "Education",
+        "slug": "jobs-education"
+      },
+      {
+        "name": "Engineering",
+        "slug": "jobs-engineering"
+      },
+      {
+        "name": "HR / Admin",
+        "slug": "jobs-hr-admin"
+      },
+      {
+        "name": "Information Technology (IT)",
+        "slug": "jobs-it"
+      },
+      {
+        "name": "Legal Services",
+        "slug": "jobs-legal-services"
+      },
+      {
+        "name": "Logistics / Distribution",
+        "slug": "jobs-logistics-distribution"
+      },
+      {
+        "name": "Manufacturing / Warehouse",
+        "slug": "jobs-manufacturing-warehouse"
+      },
+      {
+        "name": "Marine Captain / Crew",
+        "slug": "jobs-marine-captain-crew"
+      },
+      {
+        "name": "Marketing / Advertising",
+        "slug": "jobs-marketing"
+      },
+      {
+        "name": "Media, Art & Entertainment",
+        "slug": "jobs-media-art-entertainment"
+      },
+      {
+        "name": "Medical / Healthcare",
+        "slug": "jobs-medical-healthcare"
+      },
+      {
+        "name": "Real Estate",
+        "slug": "jobs-real-estate"
+      },
+      {
+        "name": "Restaurant Operations",
+        "slug": "jobs-restaurant-operations"
+      },
+      {
+        "name": "Sales / Business Development",
+        "slug": "jobs-sales"
+      },
+      {
+        "name": "Front Office",
+        "slug": "jobs-front-office"
+      },
+      {
+        "name": "Security / Guard",
+        "slug": "jobs-security-guard"
+      },
+      {
+        "name": "Sports & Fitness",
+        "slug": "jobs-sports-fitness"
+      },
+      {
+        "name": "Travel & Hospitality",
+        "slug": "jobs-travel-hospitality"
+      },
+      {
+        "name": "Farmer & Others",
+        "slug": "jobs-farmer-others"
+      }
+    ],
+    "slug": "jobs",
+    "icon": "💼"
+  },
+  {
+    "name": "Classifieds",
+    "subcategories": [
+      {
+        "name": "Motors",
+        "subcategories": [
+          {
+            "name": "Used Cars",
+            "slug": "cars"
+          },
+          {
+            "name": "New Cars",
+            "slug": "motors-new-cars"
+          },
+          {
+            "name": "Rental Cars",
+            "slug": "motors-rental-cars"
+          },
+          {
+            "name": "Motorcycles",
+            "slug": "motorcycles"
+          },
+          {
+            "name": "Auto Accessories & Parts",
+            "slug": "motor-accessories"
+          },
+          {
+            "name": "Heavy Vehicles",
+            "slug": "motors-heavy-vehicles"
+          },
+          {
+            "name": "Boats",
+            "slug": "motors-boats"
+          }
+        ],
+        "slug": "motors",
+        "icon": "🚗"
+      },
+      {
+        "name": "Mobile Phones & Tablets",
+        "slug": "classifieds-phones"
+      },
+      {
+        "name": "Electronics",
+        "slug": "classifieds-electronics"
+      },
+      {
+        "name": "Computer & Networking",
+        "slug": "classifieds-computers"
+      },
+      {
+        "name": "Business & Industrial",
+        "slug": "classifieds-business-industrial"
+      },
+      {
+        "name": "Home Appliances",
+        "slug": "classifieds-home-appliances"
+      },
+      {
+        "name": "Sports Equipment",
+        "slug": "classifieds-sports-equipment"
+      },
+      {
+        "name": "Clothing & Accessories",
+        "slug": "classifieds-clothing-accessories"
+      },
+      {
+        "name": "Camera & Imaging",
+        "slug": "classifieds-camera-imaging"
+      },
+      {
+        "name": "Jewelry & Watches",
+        "slug": "classifieds-jewelry-watches"
+      },
+      {
+        "name": "Pets",
+        "slug": "classifieds-pets"
+      },
+      {
+        "name": "Musical Instruments",
+        "slug": "classifieds-musical-instruments"
+      },
+      {
+        "name": "Gaming",
+        "slug": "classifieds-gaming"
+      },
+      {
+        "name": "Baby Items",
+        "slug": "classifieds-baby-items"
+      },
+      {
+        "name": "Toys",
+        "slug": "classifieds-toys"
+      },
+      {
+        "name": "Books",
+        "slug": "classifieds-books"
+      },
+      {
+        "name": "Music",
+        "slug": "classifieds-music"
+      },
+      {
+        "name": "DVD & Movies",
+        "slug": "classifieds-dvd-movies"
+      },
+      {
+        "name": "Furniture, Home & Gardens",
+        "slug": "classifieds-furniture"
+      },
+      {
+        "name": "Agriculture Items",
+        "slug": "classifieds-agriculture-items"
+      }
+    ],
+    "slug": "classifieds",
+    "icon": "📦"
+  },
+  {
+    "name": "Community",
+    "subcategories": [
+      {
+        "name": "Auto Services",
+        "slug": "community-auto-services"
+      },
+      {
+        "name": "Consultancy Services",
+        "slug": "community-consultancy-services"
+      },
+      {
+        "name": "Domestic Services",
+        "slug": "community-domestic-services"
+      },
+      {
+        "name": "Event & Entertainment",
+        "slug": "community-event-entertainment"
+      },
+      {
+        "name": "Freelancers",
+        "slug": "community-freelancers"
+      },
+      {
+        "name": "Health & Wellbeing Services",
+        "slug": "community-health-wellbeing-services"
+      },
+      {
+        "name": "Home Maintenance",
+        "slug": "community-home-maintenance"
+      },
+      {
+        "name": "Movers & Removals",
+        "slug": "community-movers-removals"
+      },
+      {
+        "name": "Other Services",
+        "slug": "community-other-services"
+      },
+      {
+        "name": "Restoration & Repairs",
+        "slug": "community-restoration-repairs"
+      },
+      {
+        "name": "Tutors & Classes",
+        "slug": "community-tutors-classes"
+      },
+      {
+        "name": "Web & Computer Services",
+        "slug": "community-web-computer-services"
+      }
+    ],
+    "slug": "community",
+    "icon": "🤝"
+  },
+  {
+    "name": "Agriculture Items",
+    "subcategories": [
+      {
+        "name": "Tractor",
+        "slug": "agriculture-items-tractor"
+      },
+      {
+        "name": "Power Tiller",
+        "slug": "agriculture-items-power-tiller"
+      },
+      {
+        "name": "Mini Tractor",
+        "slug": "agriculture-items-mini-tractor"
+      },
+      {
+        "name": "Plough",
+        "slug": "agriculture-items-plough"
+      },
+      {
+        "name": "Disc Plough",
+        "slug": "agriculture-items-disc-plough"
+      },
+      {
+        "name": "Mouldboard Plough",
+        "slug": "agriculture-items-mouldboard-plough"
+      },
+      {
+        "name": "Cultivator",
+        "slug": "agriculture-items-cultivator"
+      },
+      {
+        "name": "Disc Harrow",
+        "slug": "agriculture-items-disc-harrow"
+      },
+      {
+        "name": "Rotavator",
+        "slug": "agriculture-items-rotavator"
+      },
+      {
+        "name": "Rotary Tiller",
+        "slug": "agriculture-items-rotary-tiller"
+      },
+      {
+        "name": "Land Leveler",
+        "slug": "agriculture-items-land-leveler"
+      },
+      {
+        "name": "Seed Drill",
+        "slug": "agriculture-items-seed-drill"
+      },
+      {
+        "name": "Seed-cum-Fertilizer Drill",
+        "slug": "agriculture-items-seed-cum-fertilizer-drill"
+      },
+      {
+        "name": "Planter",
+        "slug": "agriculture-items-planter"
+      },
+      {
+        "name": "Paddy Transplanter",
+        "slug": "agriculture-items-paddy-transplanter"
+      },
+      {
+        "name": "Ridger",
+        "slug": "agriculture-items-ridger"
+      },
+      {
+        "name": "Furrow Opener",
+        "slug": "agriculture-items-furrow-opener"
+      },
+      {
+        "name": "Water Pump",
+        "slug": "agriculture-items-water-pump"
+      },
+      {
+        "name": "Sprinkler System",
+        "slug": "agriculture-items-sprinkler-system"
+      },
+      {
+        "name": "Drip Irrigation System",
+        "slug": "agriculture-items-drip-irrigation-system"
+      },
+      {
+        "name": "Power Sprayer",
+        "slug": "agriculture-items-power-sprayer"
+      },
+      {
+        "name": "Duster",
+        "slug": "agriculture-items-duster"
+      },
+      {
+        "name": "Power Weeder",
+        "slug": "agriculture-items-power-weeder"
+      },
+      {
+        "name": "Reaper",
+        "slug": "agriculture-items-reaper"
+      },
+      {
+        "name": "Combine Harvester",
+        "slug": "agriculture-items-combine-harvester"
+      },
+      {
+        "name": "Thresher",
+        "slug": "agriculture-items-thresher"
+      },
+      {
+        "name": "Baler",
+        "slug": "agriculture-items-baler"
+      },
+      {
+        "name": "Chaff Cutter",
+        "slug": "agriculture-items-chaff-cutter"
+      },
+      {
+        "name": "Tractor Trailer",
+        "slug": "agriculture-items-tractor-trailer"
+      },
+      {
+        "name": "Agricultural Drone",
+        "slug": "agriculture-items-agricultural-drone"
+      },
+      {
+        "name": "Grain Cleaner",
+        "slug": "agriculture-items-grain-cleaner"
+      },
+      {
+        "name": "Maize Sheller",
+        "slug": "agriculture-items-maize-sheller"
+      },
+      {
+        "name": "Rice Mill Machine",
+        "slug": "agriculture-items-rice-mill-machine"
+      },
+      {
+        "name": "Sugarcane Planter",
+        "slug": "agriculture-items-sugarcane-planter"
+      },
+      {
+        "name": "Potato Planter",
+        "slug": "agriculture-items-potato-planter"
+      },
+      {
+        "name": "Potato Digger",
+        "slug": "agriculture-items-potato-digger"
+      },
+      {
+        "name": "Mulcher",
+        "slug": "agriculture-items-mulcher"
+      },
+      {
+        "name": "Straw Reaper",
+        "slug": "agriculture-items-straw-reaper"
+      },
+      {
+        "name": "Laser Land Leveler",
+        "slug": "agriculture-items-laser-land-leveler"
+      },
+      {
+        "name": "Post Hole Digger",
+        "slug": "agriculture-items-post-hole-digger"
+      }
+    ],
+    "slug": "agriculture-items",
+    "icon": "🚜"
+  }
+]

@@ -1,0 +1,374 @@
+.page {
+  flex: 1;
+  min-height: calc(100vh - 104px);
+  padding: 42px 0 64px;
+  background: var(--bg-main);
+}
+
+.heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--primary);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.heading h1 {
+  margin-bottom: 7px;
+  color: var(--text-dark);
+  font-size: clamp(1.8rem, 4vw, 2.3rem);
+  letter-spacing: -0.04em;
+}
+
+.heading p,
+.sectionHeading p,
+.emptyPerformance p,
+.emptyNotifications p {
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.markAll,
+.error button {
+  padding: 9px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  color: var(--primary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.markAll:hover,
+.error button:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding: 12px 16px;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-md);
+  background: #fff1f2;
+  color: var(--error);
+}
+
+.state {
+  padding: 52px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--text-light);
+  text-align: center;
+}
+
+.performanceSection,
+.activitySection {
+  margin-bottom: 34px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 15px;
+}
+
+.sectionHeading h2 {
+  margin-bottom: 4px;
+  color: var(--text-dark);
+  font-size: 1.2rem;
+}
+
+.subtleLink {
+  color: var(--primary);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.subtleLink:hover {
+  text-decoration: underline;
+}
+
+.performanceList,
+.notificationList {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.performanceCard {
+  display: block;
+  padding: 18px 20px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.performanceCard + .performanceCard,
+.notification + .notification {
+  border-top: 1px solid var(--border-color);
+}
+
+.performanceCard:hover {
+  background: #fbfdff;
+}
+
+.performanceTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.performanceTitle h3 {
+  display: inline;
+  margin-right: 10px;
+  color: var(--text-dark);
+  font-size: 0.96rem;
+}
+
+.status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 0.67rem;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.totalViews {
+  color: var(--text-light);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metrics div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  background: var(--bg-main);
+}
+
+.metrics strong {
+  color: var(--text-dark);
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.metrics span {
+  color: var(--text-light);
+  font-size: 0.72rem;
+}
+
+.emptyPerformance,
+.emptyNotifications {
+  padding: 32px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.emptyPerformance h3,
+.emptyNotifications h3 {
+  margin-bottom: 5px;
+  color: var(--text-dark);
+}
+
+.emptyPerformance p,
+.emptyNotifications p {
+  margin-bottom: 12px;
+}
+
+.emptyPerformance a {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.notification {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 20px;
+  border: 0;
+  background: #ffffff;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.notification:hover {
+  background: #f8fbff;
+}
+
+.notification.unread {
+  background: #f6f9ff;
+}
+
+.notificationIcon {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.listing_expiring .notificationIcon,
+.listing_expired .notificationIcon,
+.listing_deletion_warning .notificationIcon {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.listing_rejected .notificationIcon {
+  background: #fff1f2;
+  color: var(--error);
+}
+
+.listing_deleted .notificationIcon {
+  background: #fff1f2;
+  color: var(--error);
+}
+
+.listing_approved .notificationIcon,
+.listing_renewed .notificationIcon {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.notificationCopy {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.notificationCopy strong {
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+.notificationCopy > span {
+  color: var(--text-main);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.notificationCopy small {
+  margin-top: 3px;
+  color: var(--text-light);
+  font-size: 0.72rem;
+}
+
+.unreadDot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.chevron {
+  color: #94a3b8;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.emptyBell {
+  display: block;
+  margin-bottom: 6px;
+  color: #94a3b8;
+  font-size: 2rem;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 28px 0 48px;
+  }
+
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sectionHeading {
+    align-items: flex-start;
+  }
+
+  .performanceCard,
+  .notification {
+    padding: 15px 13px;
+  }
+
+  .performanceTitle {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .metrics {
+    gap: 7px;
+  }
+
+  .metrics div {
+    padding: 9px;
+  }
+
+  .metrics span {
+    font-size: 0.65rem;
+  }
+
+  .notification {
+    gap: 10px;
+  }
+
+  .notificationIcon {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  .error {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

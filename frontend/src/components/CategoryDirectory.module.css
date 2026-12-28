@@ -1,0 +1,106 @@
+.directory {
+  padding: 40px 0;
+  background: #f8fafc;
+}
+
+.directory h2 {
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-size: 1.6rem;
+}
+
+.directory > div > p {
+  margin-bottom: 24px;
+  color: var(--text-light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.group {
+  min-width: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.group summary {
+  padding: 18px;
+  color: var(--text-dark);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.group summary:focus-visible {
+  outline: 2px solid var(--primary);
+  border-radius: 12px;
+}
+
+.count {
+  margin-left: 8px;
+  color: var(--text-light);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.links,
+.nestedLinks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.links {
+  padding: 0 18px 18px;
+}
+
+.links a {
+  display: block;
+  padding: 8px;
+  border-radius: 6px;
+
+  color: var(--text-dark);
+  font-size: 0.88rem;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  background: #edf4ff;
+  color: var(--primary);
+}
+
+.links .allLink {
+  grid-column: 1 / -1;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.nestedGroup {
+  grid-column: 1 / -1;
+}
+
+.nestedLinks {
+  padding-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .grid,
+  .links,
+  .nestedLinks {
+    grid-template-columns: 1fr;
+  }
+}

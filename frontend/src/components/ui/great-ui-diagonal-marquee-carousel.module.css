@@ -1,0 +1,185 @@
+/* Full-size background layer inside the hero */
+.root {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  isolation: isolate;
+  pointer-events: none;
+  background: #b6c1cd;
+}
+
+/* Rotated canvas creates the diagonal-marquee effect */
+.canvas {
+  position: absolute;
+  top: -43%;
+  left: -27%;
+  width: 154%;
+  height: 190%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(14px, 1.7vw, 26px);
+
+  transform: rotate(-13deg) scale(1.04);
+  transform-origin: center;
+
+  opacity: 0.96;
+  filter: saturate(1.12);
+}
+
+/* Every row has a slightly different horizontal starting point */
+.row {
+  position: relative;
+  flex: 0 0 auto;
+  width: max-content;
+  margin-left: var(--row-shift, 0);
+  transform: translateZ(0);
+}
+
+/* Moving track containing two identical groups */
+.track {
+  display: flex;
+  width: max-content;
+  flex: 0 0 auto;
+
+  animation: marqueeLeft var(--row-duration, 80s) linear infinite;
+  animation-delay: var(--row-delay, 0s);
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+.reverse {
+  animation-name: marqueeRight;
+}
+
+.group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: clamp(12px, 1.5vw, 22px);
+  padding-right: clamp(12px, 1.5vw, 22px);
+}
+
+/* The photograph tiles */
+.imageCard {
+  position: relative;
+  flex: 0 0 auto;
+
+  width: clamp(210px, 23vw, 330px);
+  height: clamp(130px, 14.5vw, 208px);
+
+  overflow: hidden;
+  border-radius: 17px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  background: #17283f;
+
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.imageCard img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  filter: brightness(1.12) saturate(1.16) contrast(1.04);
+  transform: scale(1.04);
+
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Soft gradient over each photo */
+.imageTint {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(232, 243, 255, 0),
+    rgba(196, 220, 250, 0.035)
+  );
+
+  pointer-events: none;
+}
+
+/* Overall shading for text and foreground cards */
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(118, 159, 203, 0.12) 0%,
+      rgba(123, 146, 171, 0.08) 42%,
+      rgba(214, 232, 255, 0.2) 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(217, 225, 234, 0.12) 0%,
+      rgba(235, 245, 255, 0.035) 48%,
+      rgba(219, 235, 255, 0.12) 100%
+    );
+
+  pointer-events: none;
+}
+
+/* Seamless movement: each track has two equal groups */
+@keyframes marqueeLeft {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marqueeRight {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Smaller image tiles on mobile */
+@media (max-width: 600px) {
+  .canvas {
+    top: -28%;
+    left: -48%;
+    width: 196%;
+    height: 156%;
+    gap: 13px;
+    transform: rotate(-12deg) scale(1.06);
+  }
+
+  .group {
+    gap: 12px;
+    padding-right: 12px;
+  }
+
+  .imageCard {
+    width: 210px;
+    height: 135px;
+    border-radius: 14px;
+  }
+
+}
+
+/* Respect accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none !important;
+    transform: translate3d(0, 0, 0);
+  }
+}
